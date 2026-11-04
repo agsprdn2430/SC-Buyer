@@ -303,8 +303,8 @@ logText("Checking User ID.")
 overlayText("`6Premium Script by `0[Rab Store]")
 Sleep(1000)
 
-SendPacket(2, "action|dialog_return\ndialog_name|cheats\ncheck_gems|1\n")
-Sleep(100)
+--SendPacket(2, "action|dialog_return\ndialog_name|cheats\ncheck_gems|1\n")
+--Sleep(100)
 
 local function hold()
     if GetWorld() == nil then
@@ -355,7 +355,7 @@ local function cheatSetup()
                 FindPath(tile.x, tile.y, 100)
                 if nowEnable then
                     Sleep(1000)
-                    SendPacket(2, "action|dialog_return\ndialog_name|cheats\ncheck_gems|1")
+                    --SendPacket(2, "action|dialog_return\ndialog_name|cheats\ncheck_gems|1")
                     isEnable = true
                     Sleep(1000)
                 end
@@ -374,7 +374,7 @@ local function cheatSetup()
                 place(5640, 0, 0)
                 if nowEnable then
                     Sleep(1000)
-                    SendPacket(2, "action|dialog_return\ndialog_name|cheats\ncheck_gems|1")
+                    --SendPacket(2, "action|dialog_return\ndialog_name|cheats\ncheck_gems|1")
                     isEnable = true
                     Sleep(1000)
                 end
